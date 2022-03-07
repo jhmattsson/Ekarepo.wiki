@@ -1,0 +1,9 @@
+# Windows työasema
+Tietokoneeseen luotiin uusi virtuaalikone hakemistoon `/virtual/tivi20ka-jm/W10Maanantai`. Käyttöjärjestelmänä on Windows 10 2021H2 64 bit suomenkielisenä.
+
+## Virtuaalikoneen ohjelmistot
+Koneeseen asennetut ohjelmat ilmenevät seuraavasta taulukosta:
+
+| Sovellus | Versio | Asennushakemisto |
+|---|---|---|
+Draw.io desktop | 16.5.1 | `C:\Program Files\draw.io`
