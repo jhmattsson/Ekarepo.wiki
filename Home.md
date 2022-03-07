@@ -9,7 +9,7 @@ Koneeseen asennetut ohjelmat ilmenevät seuraavasta taulukosta:
 Draw.io desktop | 16.5.1 | `C:\Program Files\draw.io`
 ShareX | 13.7.0 | `C:\Program Files\ShareX`
 Wireshark | 3.6.2 | `C:\Program Files\Wireshark`
-GitHub Desktop | 2.9.1 | `C:\Users\JohannaM\AppData\Local\GitHubDesktop`
+GitHub Desktop | 2.9.11 | `C:\Users\JohannaM\AppData\Local\GitHubDesktop`
 Office 2016 | 16.0 | `Program Files\Microsoft Office`
 
 ### Microsoft Office asetukset
