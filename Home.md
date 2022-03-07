@@ -18,3 +18,10 @@ Koneeseen asennettiin seuraavat Office-ohjelmat:
 ![Officen asennusvalinnat](https://github.com/jhmattsson/Ekarepo/blob/main/Docs/Pictures/OfficeValinnat.png)
 
 Asennettavissa osissa valintana "Suorita kaikki paikallisena" (1). Valintojen jälkeen painetaan `Asenna`-painiketta (2).
+
+### GitHub Deskttop
+Sovelluksella hallitaan paikallisia ja etärepositorion versiopäivityksiä. Sovelluksen käyttöliittymä näyttää seuraavalta:
+
+![GitHub Desktop ohjelman käyttöliittymä](https://github.com/jhmattsson/Ekarepo/blob/main/Docs/Pictures/GitHubDesktop.png)
+
+Luettelo muuttuneista tiedostoista (1), painike, jolla muuttuneet tiedostot siirrestään versionhallintaan (2), repositorin avaaminen resurssien hallinnassa (3), etärepositorion avaaminen (4), etärepositorion päivitys (5) ja (6). Valikkoriviltä (7) voi avata muita repositorioita ja tehdä tyypillisimpiä muokkauksia.
