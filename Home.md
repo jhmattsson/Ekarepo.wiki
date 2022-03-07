@@ -16,3 +16,5 @@ Office 2016 |  | `Program Files\Microsoft Office`
 Koneeseen asennettiin seuraavat Office-ohjelmat:
 
 ![Officen asennusvalinnat](https://github.com/jhmattsson/Ekarepo/blob/main/Docs/Pictures/OfficeValinnat.png)
+
+1) Asennettavat osat valintana "Suorita kaikki paikallisena" 2) Valintojen jälkeen painetaan Asenna-painiketta
