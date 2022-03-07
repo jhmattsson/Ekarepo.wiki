@@ -7,3 +7,4 @@ Koneeseen asennetut ohjelmat ilmenevät seuraavasta taulukosta:
 | Sovellus | Versio | Asennushakemisto |
 |---|---|---|
 Draw.io desktop | 16.5.1 | `C:\Program Files\draw.io`
+ShareX | 13.7.0 | `C:\Program Files\ShareX`
