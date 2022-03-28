@@ -21,6 +21,28 @@ Roolien asennuksen yhteydessä lisättiin niihin liittyvät hallintatyökalut.
 
 Roolien lisäysasetukset on määritelty seuraavassa XML-tiedostossa:
 
-```xml
+AD:n asetukset ilmenevät seuraavasta skriptistä, jolla voidaan suorittaa konfigurointi uudelleen:
+
+
+``` powershell
+#
+# Windows PowerShell script for AD DS Deployment
+#
+
+Import-Module ADDSDeployment
+Install-ADDSForest `
+-CreateDnsDelegation:$false `
+-DatabasePath "C:\Windows\NTDS" `
+-DomainMode "WinThreshold" `
+-DomainName "maanantai.intra" `
+-DomainNetbiosName "MAANANTAI" `
+-ForestMode "WinThreshold" `
+-InstallDns:$true `
+-LogPath "C:\Windows\NTDS" `
+-NoRebootOnCompletion:$false `
+-SysvolPath "C:\Windows\SYSVOL" `
+-Force:$true
+
+
 
 ```
