@@ -19,8 +19,7 @@ Palvelimeen asennettiin seuraavat roolit:
 
 Roolien asennuksen yhteydessä lisättiin niihin liittyvät hallintatyökalut.
 
-Roolien lisäysasetukset on määritelty seuraavassa XML-tiedostossa:
-
+Roolien lisäysasetukset on määritelty seuraavassa XML-tiedostossa: <https://github.com/jhmattsson/Ekarepo/blob/main/ADAsetukset.xml>
 AD:n asetukset ilmenevät seuraavasta skriptistä, jolla voidaan suorittaa konfigurointi uudelleen:
 
 
@@ -42,7 +41,7 @@ Install-ADDSForest `
 -NoRebootOnCompletion:$false `
 -SysvolPath "C:\Windows\SYSVOL" `
 -Force:$true
-
-
-
 ```
+
+## DNS-palvein
+AD:n asennus lisää automaattisesti DNS-rollin ja tekee tarvittavat vyöhykkeet (zone) ja auktorisoi DNS-palvelimen AD-palveluun.
