@@ -20,7 +20,7 @@ Palvelimeen asennettiin seuraavat roolit:
 Roolien asennuksen yhteydessä lisättiin niihin liittyvät hallintatyökalut.
 
 Roolien lisäysasetukset on määritelty seuraavassa XML-tiedostossa: 
-AD:n asetukset ilmenevät seuraavasta skriptistä, jolla voidaan suorittaa konfigurointi uudelleen: (https://github.com/jhmattsson/Ekarepo/blob/main/ADAsetukset.xml)
+AD:n asetukset ilmenevät seuraavasta skriptistä, jolla voidaan suorittaa konfigurointi uudelleen: (https://github.com/jhmattsson/Ekarepo/blob/main/ADAsetukset.xml)https://github.com/jhmattsson/Ekarepo/blob/main/ADAsetukset.xml
 
 
 ``` powershell
