@@ -59,7 +59,7 @@ IPv4-asetukset (Scope Options) ilmenevät seuraavasta taulukosta:
 002 | Microsoft Release DHCP Lease On Shutdown Option | Microsoft Options | 0x1
 003 | Router | Standard | 192.168.192.2
 006 | DNS Servers | Standard | 192.168.192.70
-015 | DNS Domain Name | Standard | maanantai.
+015 | DNS Domain Name | Standard | maanantai.intra
 
 Työasemat saavat asetuksensa seuraavan varaustaulukon (Reservations) mukaisesti:
 
