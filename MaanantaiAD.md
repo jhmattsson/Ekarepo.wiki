@@ -58,3 +58,7 @@ Palvelin jakaa lähiverkkoon tarvittavat IP-asetukset. Konfiguraatio on luotu IP
 003 | Router | Standard | 192.168.192.2
 006 | DNS Servers | Standard | 192.168.192.70
 015 | DNS Domain Name | Standard | maanantai.intra
+
+|IP address | Host |
+|---|---|
+[192.168.192.128] | ws1maanantai.maanantai.intra
