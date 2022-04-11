@@ -8,8 +8,8 @@ Käyttöjärjestelmä on Windows 2019 Server 64 bit (mahdollisesti service pack 
 Konenimi(host) | MaanantaiAD
 Toimialue(domain) | maanantai.intra
 NetBIOS-toimialue | MAANANTAI
-IP-osoite | 192.168.196.70 /24
-Reititin (default gateway) | 192.168.196.2
+IP-osoite | 192.168.192.70 /24
+Reititin (default gateway) | 192.168.192.2
 Ensisijainen DNS-palvelin | 127.0.0.1
 
 # Palvelinroolit
