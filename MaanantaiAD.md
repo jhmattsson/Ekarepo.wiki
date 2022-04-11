@@ -47,3 +47,14 @@ Install-ADDSForest `
 ## DNS-palvein
 AD:n asennus lisää automaattisesti DNS-rollin ja tekee tarvittavat vyöhykkeet (zone) ja auktorisoi DNS-palvelimen AD-palveluun.
 DNS forwarders-palvelimet määritellään käsin. VMWare-ympäristössä ensimmäinen Forwarder-palvelin on VMWaren DNS-palvelin `192.168.196.2`
+
+## DHCP-palvelin
+Palvelin jakaa lähiverkkoon tarvittavat IP-asetukset. Konfiguraatio on luotu IPv4-asetuksille. IPv6-asetuksia ei jaeta.
+
+| Option Name | Vendor | Value |
+|---|---|---|---|
+002 | Time Offset | Standard | 0x1c20
+002 | Microsoft Release DHCP Lease On Shutdown Option | Microsoft Options | 0x1
+003 | Router | Standard | 192.168.192.2 |
+006 | DNS Servers | Standard | 192.168.192.70
+015 | DNS Domain Name | Standard | maanantai.intra
